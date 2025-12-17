@@ -12,7 +12,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "s3_remote_backend" {
-  bucket = "devops-automation-project-11122334-pratik-20251120"
+  bucket = "devops-project-jenkins-20251217143302"
 
   lifecycle {
     prevent_destroy = false

@@ -23,7 +23,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket         = "devops-automation-project-11122334-pratik-20251120"
+    bucket         = "devops-project-jenkins-20251217143302"
     key            = "terraform.tfstate"
     region         = "us-east-1"
     encrypt        = true
